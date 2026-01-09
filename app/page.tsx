@@ -12,7 +12,7 @@ export default function HomePage() {
     }, 100); // short delay
 
     return () => clearTimeout(timer);
-  }, [router]);
+  }, [router]); 
 
   return (
     <div className="flex items-center justify-center min-h-screen relative overflow-hidden p-6
