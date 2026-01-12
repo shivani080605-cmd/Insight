@@ -10,6 +10,8 @@ export default function Sidebar() {
   const menuItems = [
     { name: "Dashboard", icon: "🏠", path: "/" },
     { name: "Users", icon: "👥", path: "/users" },
+    // { name: "Members", icon: "🔔", path: "/members" }, // Removed
+    { name: "Invite", icon: "📩", path: "/invite" },
     { name: "Analytics", icon: "📊", path: "/analytics" },
     { name: "Settings", icon: "⚙️", path: "/settings" },
   ];
